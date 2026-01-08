@@ -1,0 +1,27 @@
+.books {
+    font-style: italic;
+}
+
+
+
+table {
+    background-color: rgb(252, 255, 163);
+}
+
+img {
+    width: 390px;
+}
+
+.ht {
+    text-align: center;
+    background-color: azure;
+}
+.image {
+    text-align: center;
+    background-color: azure;
+}
+
+.ol {
+    background-color: aquamarine;
+}
+
